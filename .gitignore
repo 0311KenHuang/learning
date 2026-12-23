@@ -1,0 +1,10 @@
+# Local data and credentials
+研迹-*.json
+yanji-backup*.json
+*.local
+.env
+.env.*
+.vercel/
+.openai/
+.DS_Store
+node_modules/
